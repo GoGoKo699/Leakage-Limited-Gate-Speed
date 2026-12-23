@@ -1,0 +1,26 @@
+# Leakage-limited gate speed
+
+> Minimum duration of exact controlled-Z via auxiliary levels, with zero direct computational Hamiltonian and a peak total auxiliary population cap for every input.
+
+## Results and assumptions
+
+- [Overview](README.md) gives the two phase conventions, three time scales and reproduction commands.
+- [Definitions](science/model.md) fixes the control basis, operator bounds, dimensions, return condition, infima and small-cap limits.
+- [Physical interpretation](science/README.md) explains rephasing, derivative costs, time versus exposure and the applicability boundary.
+
+## Proofs
+
+- [Complex modulation](science/complex.md) proves the exact referenced optimum using the marked column and both radial legs.
+- [Slew](science/slew.md) derives the directional average bound for a fixed row and constructs a continuous complex drive.
+- [Real coupling](science/real.md) uses ordinary transpose winding and a bounded detuning.
+- [Common phase](science/projective.md) proves the sharp leading multiplier by polar paths, lifted angles, rank and a three-round schedule.
+- [Single auxiliary](science/one-level.md) proves exact projective equality at finite cap for unrestricted complex modulation.
+
+## Study and checks
+
+- [Tutorial](learning/README.md) translates Koch's two-level frame calculation into the gate model.
+- [Map](learning/milestones.md) follows the prerequisites and scientific argument in thirty steps.
+- [Comparisons](references/README.md) credits capture and release, projective holonomy and related control bounds.
+- [Numerical checks](verification/README.md) gives the setup and expected output for nine pair pulses and twelve projective schedules.
+
+Preserve the distinction between asymptotic times and finite-cap optima. Slew controls the full complex waveform, not a hard frequency cutoff. The shared phase is the only projective freedom. Operator bounds permit independent pairs in parallel. These laws do not predict device fidelity.

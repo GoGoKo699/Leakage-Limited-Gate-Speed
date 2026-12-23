@@ -20,7 +20,7 @@ If an overall phase is free, all three **leading** times acquire the same multip
 |---|---:|---:|---:|---:|
 | Multiplier | 1 | 3/4 | 3/5 | 1/2 |
 
-[Why the phase convention matters](science/projective.md) gives both the three-round schedule and the limit on parallel control. The comparison allows a common phase only. Free local gates, direct computational interactions and separate strength allowances for every link would change the problem.
+[Why the phase convention matters](science/projective.md) gives both the three-round schedule and the limit on parallel control. With a single auxiliary and unrestricted complex modulation, [equality holds at every cap](science/one-level.md). The comparison allows a common phase only. Free local gates, direct computational interactions and separate strength allowances for every link would change the problem.
 
 ## Reading routes
 
