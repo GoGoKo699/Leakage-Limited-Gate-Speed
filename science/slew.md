@@ -81,4 +81,4 @@ The duration is
 T=4\sqrt{\alpha/L}+R+\frac{\beta q}{a_0}.
 ```
 
-Here $`R`$ stays bounded and $`a_0\sim\sqrt{L\varepsilon}`$. The last term is asymptotic to $`\beta/(\sqrt L\,p^{3/4})`$. Choosing $`\beta=\pi`$ completes the proof. The phase still rotates ever faster as $`p`$ shrinks. The decreasing envelope pays for that rotation under a slew constraint. A hard frequency cutoff would be a different assumption.
+Here $`R`$ stays bounded and $`a_0\sim\sqrt{L\varepsilon}`$. The last term is asymptotic to $`\beta/(\sqrt L\,p^{3/4})`$. Choosing $`\beta=\pi`$ completes the proof. The phase still rotates ever faster as $`p`$ shrinks. The decreasing envelope pays for that rotation under a slew constraint. At a [fixed positive frequency cutoff](hard-bandwidth.md) this increasing rate is unavailable and the leading time grows inversely with the population cap.
