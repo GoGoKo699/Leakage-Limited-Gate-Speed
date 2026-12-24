@@ -4,7 +4,7 @@
 
 ## Results and assumptions
 
-- [Overview](README.md) gives the two phase conventions, three time scales and reproduction commands.
+- [Overview](README.md) gives the two phase conventions, three powers of the leakage cap, the bandwidth crossover and reproduction commands.
 - [Definitions](science/model.md) fixes the control basis, operator bounds, dimensions, return condition, infima and small-cap limits.
 - [Physical interpretation](science/README.md) explains rephasing, derivative costs, time versus exposure and the applicability boundary.
 
@@ -12,8 +12,9 @@
 
 - [Complex modulation](science/complex.md) proves the exact referenced optimum using the marked column and both radial legs.
 - [Slew](science/slew.md) derives the directional average bound for a fixed row and constructs a continuous complex drive.
+- [Hard bandwidth](science/hard-bandwidth.md) gives the fixed-reference crossover, the vanishing-bandwidth criterion, the constant-coupling penalty and pulses with finite spectra. The complex coupling extends to a globally bounded waveform. Only the norm of the auxiliary Hamiltonian is constrained.
 - [Real coupling](science/real.md) uses ordinary transpose winding and a bounded detuning.
-- [Common phase](science/projective.md) proves the sharp leading multiplier by polar paths, lifted angles, rank and a three-round schedule.
+- [Common phase](science/projective.md) proves the sharp leading multiplier by polar paths, lifted angles, rank and a three-round schedule for unrestricted, real and slew-limited drives. These schedules do not preserve a hard cutoff.
 - [Single auxiliary](science/one-level.md) proves exact projective equality at finite cap for unrestricted complex modulation.
 
 ## Study and checks
@@ -21,6 +22,6 @@
 - [Tutorial](learning/README.md) translates Koch's two-level frame calculation into the gate model.
 - [Map](learning/milestones.md) follows the prerequisites and scientific argument in thirty steps.
 - [Comparisons](references/README.md) credits capture and release, projective holonomy and related control bounds.
-- [Numerical checks](verification/README.md) gives the setup and expected output for nine pair pulses and twelve projective schedules.
+- [Numerical checks](verification/README.md) gives the setup and expected output for nine pair pulses, twelve projective schedules and the spectral examples.
 
-Preserve the distinction between asymptotic times and finite-cap optima. Slew controls the full complex waveform, not a hard frequency cutoff. The shared phase is the only projective freedom. Operator bounds permit independent pairs in parallel. These laws do not predict device fidelity.
+Preserve the distinction between asymptotic times and finite-cap optima. A bound on the full complex derivative still allows rapidly rotating weak drives. A hard cutoff limits the Fourier support. The shared phase is the only projective freedom. Operator bounds permit independent pairs in parallel. These laws do not predict device fidelity.
